@@ -53,6 +53,11 @@ app.delete('/api/products/:id', async (req, res) => {
   if (!product) return res.status(404).json({ message: "Product not found" });
   res.json({ message: "Product deleted" });
 });
+// PASTE YOUR NEW ENDPOINT HERE 👇
+
+app.get('/api/hello', (req, res) => {
+  res.json({ message: 'Hello, I am Dominion.Dev!' });
+});
 
 
 app.listen(port, () => {
